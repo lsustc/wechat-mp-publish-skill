@@ -1,3 +1,5 @@
+**炭黑AI工坊 · 实战手记** · [用 Claude Code 做公众号发稿 Skill](https://mp.weixin.qq.com/s/_INtIUaOr-l7312wvRz39w)｜从 Markdown、四张正文图到微信草稿箱，附新版编辑器四坑实录。
+
 # 公众号自动发稿 Skill 完整包（Claude Code / Codex 通用）
 
 > 一句话把本地 Markdown 渲染为深炭黑极简微信内联 HTML，自动上传本地配图到官方图床、写入 2026 新版微信公众号草稿箱并弹起实时扫码预览窗（代码层物理禁止群发）。
